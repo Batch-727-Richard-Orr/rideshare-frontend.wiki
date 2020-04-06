@@ -2,7 +2,7 @@
 This page is comprised of 3 major components: home-page, login, and sign-up-modal.
 
 ### home-page
-This is just an html page that holds the login and sign-up-modal components.
+This is just an html page that also holds the login and sign-up-modal components.
 
 ### login
 This component houses the text of the Log In button itself, the modal that shows up when clicked, and the code necessary to log in as a user.
