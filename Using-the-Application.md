@@ -1,4 +1,3 @@
-# Using the Application
 Once you're on the homepage, you can register a new account with the Sign Up button or log in with the Log In button.
 ![](https://i.imgur.com/HWRVf6R.jpg)
 If you don't want to register a new account, a good test user is `tcurd9` who has a series of nearby drivers available and is a driver himself.
